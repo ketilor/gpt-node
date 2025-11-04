@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inspiration Palette</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero" role="banner">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Design resource</p>
+        <h1 class="hero__title">Curated colors for bold digital experiences</h1>
+        <p class="hero__subtitle">
+          Explore hand-picked palettes, export ready-to-use tokens, and craft
+          vibrant websites that feel alive.
+        </p>
+        <div class="hero__actions">
+          <button id="generatePalette" class="button button--primary">
+            Generate palette
+          </button>
+          <button id="toggleTheme" class="button button--ghost">
+            Toggle theme
+          </button>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="star-field"></div>
+      </div>
+    </header>
+
+    <main class="content" role="main">
+      <section class="palette" aria-live="polite">
+        <h2 class="palette__title">Featured palette</h2>
+        <p class="palette__subtitle">
+          Tap a swatch to copy the hex code and add it to your design system.
+        </p>
+        <div id="paletteGrid" class="palette__grid" role="list"></div>
+      </section>
+
+      <section class="features" aria-label="Platform highlights">
+        <article class="feature-card">
+          <h3 class="feature-card__title">Ready-made gradients</h3>
+          <p>
+            Get access to 100+ gradient presets that pair perfectly with the
+            generated palettes. Export CSS or Figma styles in a single click.
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3 class="feature-card__title">Accessibility first</h3>
+          <p>
+            Every color combination is checked for contrast to ensure your
+            interfaces are inclusive and readable for everyone.
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3 class="feature-card__title">Realtime collaboration</h3>
+          <p>
+            Invite teammates, capture feedback, and iterate on palettes together
+            without leaving the browser.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <p>Crafted with care for the modern web.</p>
+      <div class="footer__links">
+        <a href="#" aria-label="View documentation">Docs</a>
+        <a href="#" aria-label="Visit community hub">Community</a>
+        <a href="#" aria-label="Read the changelog">Changelog</a>
+      </div>
+    </footer>
+
+    <dialog id="toast" class="toast" aria-live="assertive"></dialog>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
